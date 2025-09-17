@@ -1,0 +1,30 @@
+@"
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+*.ipynb
+.ipynb_checkpoints/
+
+# Data / models / logs
+data/
+*.csv
+*.tsv
+*.parquet
+*.xlsx
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.onnx
+logs/
+
+# IDE / OS
+.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
